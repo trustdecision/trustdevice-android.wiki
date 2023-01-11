@@ -42,5 +42,5 @@ TrustDecision device fingerprint aims to identify the key indicators of the devi
 
 
 #### Article source 
-Official website：https://www.trustdecision.com/blog/what-is-device-fingerprint 
+Official website：https://www.trustdecision.com/blog/what-is-device-fingerprint</br>
 LinkedIn：https://www.linkedin.com/pulse/what-device-fingerprint-trustdecision
