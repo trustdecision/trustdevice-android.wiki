@@ -1,22 +1,22 @@
 ## Combined with our nearly tens of billions of data samples, the comprehensive attribution success rate is above 99.5%.
 
-### Definition
+## Definition
 
 The device fingerprint is the device's identity certificate. In the Internet society, all devices that are connected to the network have unique IDs. Whether mobile phones, tablets, desktop computers, smart speakers, smart door locks, or even connected car systems. Device fingerprint also has other names, such as device identifiers, device serial numbers, device advertising identifiers, and so on. All of this is to give the device a unique ID number or ID card. In broader terms, a device fingerprint marks the device in the system using a method that ensures a low duplication rate and high accuracy. The generation of device fingerprints is a process that comprehensively calculates multi-state, multi-temporal device information and attribution using characteristics. The purpose is the same as that of a person's ID card, which is to mark a real individual accurately and uniquely.
 
-### Provider
+## Provider
 
 We can divide manufacturers into three categories according to their device fingerprinting capability. The three parties are hardware manufacturers, system providers, and application developers.
 
-#### Hardware Manufacturers
+### Hardware Manufacturers
 
 The hardware manufacturer is closest to the bottom layer of the device and can create a unique device identifier on the device hardware, which can be provided to system and application manufacturers through the interaction of hardware and software. Because hardware is the basic component of the device, the cost and difficulty of disassembly and replacement are very high and require technical skills. Hence, its stability is the highest.
 
-#### System Providers
+### System Providers
 
 The system is fundamentally the largest application running on hardware devices, which makes it the basic platform for running applications. The cost and difficulty of its disassembly and replacement are also relatively high, requiring certain technical skills. Many system manufacturers will preset certain unique device identifiers to monitor the operation of the system. Some of these identifiers are shown on the application layer where some are embedded into the system. These identifiers are the most common device identifiers used.
 
-#### Application developers
+### Application developers
 
 Application developers are also the largest group and the most difficult category for manufacturing device identifiers. Application developers cannot directly access the device hardware and access it indirectly through the system provider. As their accesses are indirect, this process has a high-risk exposure which makes it vulnerable to attacks. System providers try their best to restrain their abilities and not expose more information to the application layer. These are the difficulties that application developers need to face in the process of manufacturing device fingerprints. If there is a difficulty, there will be demand. Because of this, there is a huge market demand for application developers to manufacture device fingerprints. The device fingerprints we usually discuss mainly refer to device fingerprints made by application developers.
 
@@ -39,3 +39,8 @@ The development of device fingerprints is closely related to the development his
 ## Solution
 
 TrustDecision device fingerprint aims to identify the key indicators of the device. It should be verifiable on the Internet, with the characteristics of cross-time, cross-region, and cross-application, and is also safe and resistant to attacks. To achieve this goal, we collect and process data from multiple dimensions of physical equipment, provide a variety of compatibility solutions for different application platforms, provide compliant advice and guidance in all aspects of data processing, and add the corresponding protection mechanism. We conduct a comprehensive analysis of the readable hardware information, system information, application information, and environmental information of the device, and perform multi-level attribution of strong and weak features through the correlation, aggregation, and discreteness of the data. Combined with algorithms and resource libraries, calculate the globally unique ID of the device. TrustDevice collects multi-dimensional data, such as embedded SDK, network interaction information, etc., and sends the data of associated devices to the global data service center through a trusted channel. Through our computing engine, combined with a large number of data samples, Calculate the unique ID of the device. In this way, we can always attribute the same physical device in different states and different times and spaces to a unique ID that is unique in the world. Combined with our nearly tens of billions of data samples, the comprehensive attribution success rate is above 99.5%.
+
+
+#### Article source
+Official website：https://www.trustdecision.com/blog/what-is-device-fingerprint
+LinkedIn：https://www.linkedin.com/pulse/what-device-fingerprint-trustdecision
