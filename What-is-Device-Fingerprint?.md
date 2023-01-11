@@ -1,3 +1,21 @@
+<p align="center">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="resources/logo_light.png" />
+      <source media="(prefers-color-scheme: light)" srcset="resources/logo_dark.png" />
+      <img src="resources/logo_dark.png" alt="TrustDevice logo" width="729px" height="67px" />
+    </picture>
+</p>
+<p align="center">
+  <a href="https://jitpack.io/#trustdecision/trustdevice-android">
+    <img src="https://jitpack.io/v/trustdecision/trustdevice-android.svg" alt="Latest release">
+  </a>
+  <a href="https://github.com/trustdecision/trustdevice-android/actions?workflow=android">
+    <img src="https://github.com/trustdecision/trustdevice-android/workflows/Android CI/badge.svg" alt="Build status">
+  </a>
+  <a href="https://android-arsenal.com/api?level=21">
+    <img src="https://img.shields.io/badge/API-21%2B-brightgreen.svg" alt="Android minAPI status">
+  </a>
+</p>
 ## Combined with our nearly tens of billions of data samples, the comprehensive attribution success rate is above 99.5%.
 
 ## Definition
