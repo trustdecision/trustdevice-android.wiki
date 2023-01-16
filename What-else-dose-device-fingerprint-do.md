@@ -1,3 +1,11 @@
+<p align="left">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/trustdecision/trustdevice-android/blob/main/resources/logo_light.png" />
+      <source media="(prefers-color-scheme: light)" srcset="https://github.com/trustdecision/trustdevice-android/blob/main/resources/logo_dark.png" />
+      <img src="https://github.com/trustdecision/trustdevice-android/blob/main/resources/logo_dark.png" alt="TrustDevice logo" width="729px" height="67px" />
+    </picture>
+</p>
+
 # The device's fingerprint also needs to constantly strengthen its shield to fight against the increasingly sharp spear produced by malicious organizations.
 
 **Introduction**
